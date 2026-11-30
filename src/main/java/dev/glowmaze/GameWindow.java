@@ -2,6 +2,7 @@ package dev.glowmaze;
 
 import java.awt.Dimension;
 import java.awt.Toolkit;
+
 import javax.swing.JFrame;
 
 /** The game's window: half the screen in each direction, centred, fixed size (spec rule 1). */
